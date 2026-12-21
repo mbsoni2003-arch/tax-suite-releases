@@ -2,7 +2,7 @@
 
 Official early-access beta installers for **ITR Tax Suite** (`AY 2026-27`) and **M-GST** (`GST V3.2.4`) — fast, 100% offline Windows desktop software for Indian Chartered Accountants.
 
-- **Website:** https://polite-alfajores-028b47.netlify.app
+- **Website:** https://mtaxsuite.netlify.app
 - **Latest Beta Release:** https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.0-beta
 
 ## Purchase & Licensing
