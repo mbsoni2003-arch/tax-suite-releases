@@ -1,10 +1,21 @@
 # M-ITR & M-GST — Official Windows Releases (Mihir Automation)
 
-Official early-access beta installers for **M-ITR** (`AY 2026-27`) and **M-GST** (`GST V3.2.4`) — fast, 100% offline Windows desktop software for Indian Chartered Accountants.
+Certified, fast, **100% offline** Windows desktop software for Indian Chartered Accountants covering **M-ITR** (`AY 2026-27`) and **M-GST** (`GST V3.2.4`).
 
 - **Website:** https://mihirautomation.in
 - **Privacy Policy:** https://mihirautomation.in/privacy
-- **Latest Beta Release:** https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.0-beta
+- **Microsoft Store — M-ITR Tax Suite:** https://apps.microsoft.com/detail/9P6NV3K6D456
+- **Microsoft Store — M-GST:** https://apps.microsoft.com/detail/9P9661SVFJ1X
+- **Latest Direct Release:** https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.0-beta
+
+## Install from Microsoft Store (Recommended)
+
+Both apps are officially certified and available on the Microsoft Store with automatic updates:
+
+| Software | Store ID | Link |
+| :--- | :--- | :--- |
+| **M-ITR Tax Suite** (`AY 2026-27`) | `9P6NV3K6D456` | [Get M-ITR from Microsoft Store](https://apps.microsoft.com/detail/9P6NV3K6D456) |
+| **M-GST** (`GST V3.2.4`) | `9P9661SVFJ1X` | [Get M-GST from Microsoft Store](https://apps.microsoft.com/detail/9P9661SVFJ1X) |
 
 ## Purchase & Licensing
 
