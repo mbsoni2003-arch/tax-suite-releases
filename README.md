@@ -9,16 +9,23 @@ Certified, fast, **100% offline** Windows desktop Income Tax (**M-ITR**, `AY 202
 - **Winman Alternative Comparison:** https://mihirautomation.in/winman-alternative
 - **About Founder (Mihir Bhupesh Soni):** https://mihirautomation.in/about
 - **Privacy Policy:** https://mihirautomation.in/privacy
-- **Latest Direct Release:** https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.0-beta
+- **Latest Release Notes:** https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.1
 
 ## Install from Microsoft Store (Recommended)
 
 Both apps are officially certified and available on the Microsoft Store with automatic updates and zero SmartScreen warnings:
 
-| Software | Store ID | Link |
-| :--- | :--- | :--- |
-| **M-ITR Tax Suite** (`AY 2026-27`, ITR-1 to ITR-7) | `9P6NV3K6D456` | [Get M-ITR from Microsoft Store](https://apps.microsoft.com/detail/9P6NV3K6D456) |
-| **M-GST** (`GST V3.2.4`, GSTR-1 to 9C) | `9P9661SVFJ1X` | [Get M-GST from Microsoft Store](https://apps.microsoft.com/detail/9P9661SVFJ1X) |
+| Software | Latest Version | Store ID | Link |
+| :--- | :--- | :--- | :--- |
+| **M-ITR Tax Suite** (`AY 2026-27`, ITR-1 to ITR-7) | `0.1.1.0` | `9P6NV3K6D456` | [Get M-ITR from Microsoft Store](https://apps.microsoft.com/detail/9P6NV3K6D456) |
+| **M-GST** (`GST V3.2.4`, GSTR-1 to 9C) | `4.0.1.0` | `9P9661SVFJ1X` | [Get M-GST from Microsoft Store](https://apps.microsoft.com/detail/9P9661SVFJ1X) |
+
+### What's New in `v1.0.1` (`M-GST 4.0.1.0` & `M-ITR 0.1.1.0`)
+- **M-GST standalone License Key Activation button:** Live-status **Activate License** button in the top header bar, welcome banner, and `Actions` menu — paste a signed license key/JSON or pick `license.json` offline (no PowerShell needed).
+- **Portal Auto-Import Automation:** Unified `M-GST_Downloads`, Schema v1 + v2 manifests, WAF/error HTML filtering (`accessdenied.htm`), multi-period GST isolation, `GSTR-3B` & `AIS` PDF fallback parsing, serialized FIFO import queue in `M-ITR`, and consolidated summary toasts with status badges & Retry.
+- **Correctness & Hardening Fixes:** Fixed GSTIN/PAN substring collisions, underscore-delimited regex boundaries across portal & `.wgst` importers, `GSTR-3B` preservation on RETTRACK status sync, and the `M-GST` → `M-ITR` turnover snapshot bridge.
+
+Full notes & SHA-256 checksums: [Release `v1.0.1`](https://github.com/mbsoni2003-arch/tax-suite-releases/releases/tag/v1.0.1).
 
 ## Why CA Offices Switch to M-ITR & M-GST
 
@@ -35,7 +42,14 @@ To purchase an offline Ed25519 license (Solo CA, Firm Multi-Seat, or Unified Sui
 - **WhatsApp / Call:** **+91 70215 41031**
 - **Website:** https://mihirautomation.in/downloads
 
-## Direct Downloads (`v1.0.0-beta`)
+## Release Checksums (`v1.0.1` Microsoft Store MSIX)
+
+| Package | SHA-256 |
+| :--- | :--- |
+| `M-GST_4.0.1.0_x64.msix` | `C1885DEDFD5CFF57847AD38F4A226662F1CB4D115DC588CF659FE6C0BF4F9D2C` |
+| `M-ITR_Tax_Suite_0.1.1.0_x64.msix` | `0470CAFDF5D0ABFCD3813609ED97C37DCB4751E951C00A2FDEC880FC894D1BF0` |
+
+## Previous Direct Beta Installers (`v1.0.0-beta`)
 
 | Software | Size | Download | SHA-256 |
 | :--- | :--- | :--- | :--- |
@@ -45,9 +59,9 @@ To purchase an offline Ed25519 license (Solo CA, Firm Multi-Seat, or Unified Sui
 Verify locally in PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 "<downloaded-file>.exe"
+Get-FileHash -Algorithm SHA256 "<downloaded-file>"
 ```
 
 ---
 
-*Note: This repository hosts official release installers only. Application source code is proprietary. Winman is a registered trademark of its respective owner; M-ITR and M-GST are independent software applications by Mihir Automation.*
+*Note: This repository hosts official release metadata and installers only. Application source code is proprietary. Winman is a registered trademark of its respective owner; M-ITR and M-GST are independent software applications by Mihir Automation.*
